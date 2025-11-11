@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medicine Visual Scanner</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            margin: 20px;
+        }
+
+        video {
+            width: 300px;
+            height: 300px;
+            border: 2px solid #ccc;
+        }
+
+        img {
+            width: 200px;
+            margin-top: 10px;
+        }
+
+        button {
+            padding: 10px 20px;
+            margin: 10px;
+            font-size: 16px;
+        }
+
+        #result {
+            margin-top: 20px;
+            font-size: 18px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Medicine Visual Scanner</h1>
+    <video id="video" autoplay></video>
+    <br>
+    <button id="captureBtn">Capture Medicine</button>
+    <br>
+    <canvas id="canvas" style="display:none;"></canvas>
+    <img id="capturedImage" alt="Captured Image">
+    <div id="result">Medicine info will appear here</div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
